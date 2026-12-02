@@ -1,4 +1,7 @@
-VIVOMEDIA:
-  GooglePageSpeed:
-    JpegOptimization:
-      enabled: true
+Neos:
+  Media:
+    image:
+      defaultOptions:
+        # JPEG chroma subsampling 4:2:0 (2x2), passed to Imagine when Neos saves a thumbnail.
+        # Imagine casts the values to integers: [2] = 4:2:0, [2, 1, 1] = 4:2:2, [1] = 4:4:4
+        jpeg_sampling_factors: [2]
